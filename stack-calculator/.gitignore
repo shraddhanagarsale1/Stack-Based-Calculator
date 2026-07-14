@@ -1,0 +1,13 @@
+# Build output
+postfix_calculator
+*.o
+*.out
+*.exe
+
+# IDE
+.vscode/
+.idea/
+cmake-build-*/
+
+# macOS
+.DS_Store
